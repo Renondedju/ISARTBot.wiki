@@ -1,6 +1,6 @@
 # **November 2019 (version 2.00)**
 
-Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now able to work with multiple discord servers without losing any of its previous features! We worked for more than 5 months and created around **~150** commits. All this hard work allowed us the completely rework the bases of the bot, allowing for faster response times, better data management and a lot more exciting features!   
+Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now able to work with multiple Discord servers without losing any of its previous features! We worked for more than 5 months and created around **~150** commits. All this hard work allowed us the completely rework the bases of the bot, allowing for faster response times, better data management and a lot more exciting features!   
 Here is the list of all the changes that have been made:
 
 ---
@@ -13,7 +13,7 @@ The starboard is now available for every server the bot is in, to set up the sta
 ---
 ## Self assignable roles
 
-Self assignable roles (sar for short) are now available ! To create a new sar, just use the `!sar create` command. Then all you have to do is use the `!iam` and `!iamn` commands to assign yourself a role.  
+Self assignable roles (sar for short) are now available! To create a new sar, just use the `!sar create` command. Then all you have to do is use the `!iam` and `!iamn` commands to assign yourself a role.  
 You can also get a list of every sar available on your server using `!sar list`.
 
 ---
@@ -26,7 +26,7 @@ Feeling hungry but you don't know what is the foodtruck of the day? Just ask the
 ---
 ## Games
 
-When set up, the bot can automatically assign you roles based on the games that you play. This is super useful if you want to be able to mention only your friends that play your game or if you want to create hidden channels only accessible by people who play the game.
+When set up, the bot can automatically assign you roles based on the games you play. This is super useful if you want to be able to mention only your friends that play your game or if you want to create hidden channels only accessible by people who play the game.
 
 > You can also add or removes the roles yourself by using the commands `!iam` and `!iamn`, more info in the self assignable role section
 
