@@ -1,7 +1,8 @@
 # **November 2019 (version 2.00)**
 
-Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now able to work with multiple Discord servers without losing any of its previous features! We worked for more than 5 months and created around **~150** commits. All this hard work allowed us the completely rework the bases of the bot, allowing for faster response times, better data management and a lot more exciting features!   
-Here is the list of all the changes that have been made:
+Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now able to work with **multiple Discord servers** without losing any of its previous features! We worked for more than **5 months** and created around **~150** commits. All this hard work allowed us the completely rework the bases of the bot, allowing for faster response times, better data management and a lot more exciting features!   
+
+<ins>Here is the list of all the changes that have been made:</ins>
 
 ---
 ## ⭐ Starboard ⭐
@@ -28,7 +29,7 @@ Feeling hungry but you don't know what is the foodtruck of the day? Just ask the
 
 When set up, the bot can automatically assign you roles based on the games you play. This is super useful if you want to be able to mention only your friends that play your game or if you want to create hidden channels only accessible by people who play the game.
 
-> You can also add or removes the roles yourself by using the commands `!iam` and `!iamn`, more info in the self assignable role section
+> You can also add or removes the roles yourself by using the commands `!iam` and `!iamn`, more info in the [self assignable role section](#self-assignable-roles)
 
 ![game assignation gif](images/game_assignation.gif)
 
