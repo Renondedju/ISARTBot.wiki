@@ -7,7 +7,7 @@ Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now 
 ---
 ## ⭐ Starboard ⭐
 
-The starboard is now available for every server the bot is in, to set up the starboard you simply have to use the `!starboard set` command and passing in the channel you want the bot to use as starboard. Once this is done, you just have to react to messages with that sweet star emoji!
+The starboard is now available for every server the bot is in, to set up the starboard you simply have to use the `!starboard set` command and passing in the channel you want the bot to use as starboard. Once this is done, you just have to react to messages with that sweet star emoji! ⭐
 
 ![starboard set gif](images/starboard_set.gif)
 
