@@ -1,6 +1,6 @@
-# **November 2019 (version 2.00)**
+# **January 2020 (version 2.00)**
 
-Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now able to work with **multiple Discord servers** without losing any of its previous features! We worked for more than **6 months** and created around **~150** commits. All this hard work allowed us the completely rework the bases of the bot, allowing for faster response times, better data management and a lot more exciting features!   
+Welcome to the November 2019 release of ISART-Bot. As announced, the bot is now able to work with **multiple Discord servers** without losing any of its previous features! We worked for more than **7 months** and created around **~150** commits. All this hard work allowed us the completely rework the bases of the bot, allowing for faster response times, better data management and a lot more exciting features!   
 
 <ins>Here is the list of all the changes that have been made:</ins>
 
