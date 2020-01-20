@@ -27,7 +27,7 @@ Feeling hungry but you don't know what is the foodtruck of the day? Just ask the
 ---
 ## Games
 
-When set up, the bot can automatically assign you roles based on the games you play. This is super useful if you want to be able to mention only your friends that play your game or if you want to create hidden channels only accessible by people who play the game.
+When set up, the bot can automatically assign to you roles based on the games you play. This is super useful if you want to be able to mention only your friends that play your game or if you want to create hidden channels only accessible by people who play the game.
 
 > You can also add or removes the roles yourself by using the commands `!iam` and `!iamn`, more info in the [self assignable role section](#self-assignable-roles)
 
